@@ -39,7 +39,7 @@
       <a href="#wins" data-go="5">Wins</a>
       <a href="#contact" data-go="6">Contact</a>
     </nav>
-    <a class="nav-cta magnetic" href="mailto:sanketvalunj6@gmail.com">Hire me</a>
+    <a class="nav-cta" href="mailto:sanketvalunj6@gmail.com">Hire me</a>
   </header>
 
   <div class="progress"><span id="progress"></span></div>
@@ -48,7 +48,7 @@
     <div class="track" id="track">
 
       <!-- ============ 0 · HOME ============ -->
-      <section class="panel hero" id="home" data-theme="dark">
+      <section class="panel hero" id="home">
         <div class="hero-media" id="heroMedia">
           <img src="assets/hero.jpg" alt="Sanket Valunj" id="heroImg" />
         </div>
@@ -69,11 +69,11 @@
           <h2 class="hero-line l2">Bridging research and engineering.</h2>
 
           <div class="hero-cta">
-            <a href="assets/Sanket_Valunj_Resume.pdf" download class="btn btn-glow magnetic">
+            <a href="assets/Sanket_Valunj_Resume.pdf" download class="btn btn-glow">
               <span>Download Resume</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
             </a>
-            <a href="#projects" data-go="4" class="btn btn-line magnetic"><span>See my work</span></a>
+            <a href="#projects" data-go="4" class="btn btn-line"><span>See my work</span></a>
           </div>
 
           <div class="hero-social">
@@ -95,48 +95,105 @@
         <div class="scroll-cue mono"><span>Scroll</span><i></i></div>
       </section>
 
-      <!-- ============ 1 · ABOUT ============ -->
+      <!-- ============ ABOUT ============ -->
       <section class="panel" id="about">
         <div class="panel-in about">
-          <div class="about-left">
-            <p class="kicker mono reveal">01 — About</p>
-            <blockquote class="quote reveal">“The best systems don't just <span class="hl">predict</span>, they <span class="hl">decide</span> and <span class="hl">act</span>.”</blockquote>
-            <p class="body reveal">I'm a third-year Computer Engineering student at <b>PICT, Pune</b> (CGPA 9.27). I like hard, messy, real-world problems: reconstructing cyber attacks as graphs, merging railway maintenance blocks with constraint solvers, and giving farmers advice in their own language.</p>
-            <div class="tag-groups reveal">
-              <div><h4>AI &amp; ML</h4><p>LLMs · RAG · LangGraph · Multi-agent</p></div>
-              <div><h4>Full-Stack</h4><p>FastAPI · Next.js · React · Node</p></div>
-              <div><h4>Optimisation</h4><p>CP-SAT · A* · ALNS · Graphs</p></div>
+          <div class="about-layout">
+            <div class="about-main">
+              <div class="about-copy about-reveal">
+                <p class="about-eyebrow mono">Computer Engineering · PICT, Pune</p>
+                <h2 class="about-headline">Building intelligent systems that solve real problems.</h2>
+                <p class="about-description">I'm Sanket Valunj, a Computer Engineering student at PICT, Pune. My work sits at the intersection of artificial intelligence, mathematical optimization and software engineering. I am particularly interested in building intelligent systems that go beyond prediction to support meaningful real-world decisions.</p>
+                <blockquote class="about-principle">“The best systems don't just predict, they decide and act.”</blockquote>
+              </div>
+
+              <div class="about-metrics about-reveal" aria-label="Academic and achievement highlights">
+                <div class="about-metric">
+                  <strong>9.27</strong>
+                  <span>CGPA</span>
+                  <small>Computer Engineering</small>
+                </div>
+                <div class="about-metric">
+                  <strong>99.2</strong>
+                  <span>MHT-CET percentile</span>
+                  <small>PICT, Pune</small>
+                </div>
+                <div class="about-metric about-metric-wide">
+                  <strong>3</strong>
+                  <span>Competition results</span>
+                  <small>TechRush winner · Reverse Coding runner-up · Barclays grand finalist</small>
+                </div>
+              </div>
+
+              <div class="expertise-grid" aria-label="Areas of expertise">
+                <article class="expertise-tile expertise-ai about-reveal">
+                  <p class="expertise-label mono">Artificial intelligence</p>
+                  <div>
+                    <h3>AI &amp; Multi-Agent Systems</h3>
+                    <p>LLMs · RAG · LangGraph</p>
+                  </div>
+                </article>
+                <article class="expertise-tile expertise-software about-reveal">
+                  <p class="expertise-label mono">Engineering</p>
+                  <div>
+                    <h3>Software Engineering</h3>
+                    <p>FastAPI · React · Next.js · Node.js</p>
+                  </div>
+                </article>
+                <article class="expertise-tile expertise-algorithms about-reveal">
+                  <p class="expertise-label mono">Methods</p>
+                  <div>
+                    <h3>Algorithms &amp; Optimization</h3>
+                    <p>CP-SAT · A* · ALNS · Graph algorithms</p>
+                  </div>
+                </article>
+              </div>
             </div>
-          </div>
-          <div class="about-right">
-            <div class="portrait reveal tilt">
-              <img src="assets/profile2.png" alt="Sanket portrait" />
-              <span class="portrait-tag mono">Pune, IN 📍</span>
-            </div>
-            <div class="stat-row">
-              <div class="stat reveal"><b data-count="9.27" data-dec="2">0</b><span>CGPA</span></div>
-              <div class="stat reveal"><b data-count="99.2" data-dec="1">0</b><span>CET %ile</span></div>
-              <div class="stat reveal"><b data-count="3" data-dec="0">0</b><span>Hackathon podiums</span></div>
-            </div>
+
+            <figure class="about-portrait about-reveal">
+              <div class="portrait-image">
+                <img src="assets/profile2.png" alt="Portrait of Sanket Valunj" />
+              </div>
+              <figcaption class="portrait-caption">
+                <div>
+                  <strong>Sanket Valunj</strong>
+                  <span>Computer Engineering · PICT</span>
+                </div>
+                <span class="portrait-location">Pune, India</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
-        <div class="marquee" aria-hidden="true"><div class="marquee-track mono">
-          <span>PYTHON ✦ LLMs ✦ LANGGRAPH ✦ FASTAPI ✦ NEXT.JS ✦ ELASTICSEARCH ✦ CP-SAT ✦ C++ ✦ SIH 2026 ✦ BARCLAYS FINALIST ✦ </span>
-          <span>PYTHON ✦ LLMs ✦ LANGGRAPH ✦ FASTAPI ✦ NEXT.JS ✦ ELASTICSEARCH ✦ CP-SAT ✦ C++ ✦ SIH 2026 ✦ BARCLAYS FINALIST ✦ </span>
-        </div></div>
       </section>
 
-      <!-- ============ 2 · JOURNEY ============ -->
-      <section class="panel" id="journey">
-        <div class="panel-in">
-          <p class="kicker mono reveal">02 — Journey</p>
-          <h2 class="title reveal">The road <span class="grad">so far</span></h2>
-          <div class="timeline hscroll">
-            <article class="t-card reveal tilt"><span class="t-year mono">2023</span><h3>Army Public School, Dighi</h3><p>10th SSC 95.8% · 12th HSC 81.4%. NCC Cadet Commander: drills, teams, discipline.</p></article>
-            <article class="t-card reveal tilt"><span class="t-year mono">2024</span><h3>Joined PICT</h3><p>B.Tech Computer Engineering after a 99.2 percentile in MHT-CET. Class Representative since semester 1.</p></article>
-            <article class="t-card reveal tilt"><span class="t-year mono">2025</span><h3>TechRush Winner</h3><p>Won PISB TechRush'25 (IEEE PICT), runner-up in Reverse Coding. ML Domain Coordinator at Impetus, Concepts'25.</p></article>
-            <article class="t-card reveal tilt"><span class="t-year mono">2026</span><h3>Barclays Hack-O-Hire</h3><p>Grand Finalist in the 24-hour hackathon. Agri Domain Coordinator &amp; Social Media Head for TechFiesta'26.</p></article>
-            <article class="t-card reveal tilt accent"><span class="t-year mono">Now</span><h3>Building Vajra · SIH 2026</h3><p>AI block planning for Indian Railways, and more multi-agent LLM systems.</p></article>
+      <!-- ============ JOURNEY ============ -->
+      <section class="panel journey" id="journey" aria-labelledby="journeyTitle">
+        <div class="panel-in journey-in">
+          <header class="journey-heading">
+            <div>
+              <p class="journey-eyebrow mono reveal">Milestones · 2023—26</p>
+              <h2 class="journey-title reveal" id="journeyTitle">Progress,<br /><em>in chapters.</em></h2>
+            </div>
+            <p class="journey-intro reveal">A record of the places, people and problems shaping my work so far.</p>
+          </header>
+          <div class="journey-layout">
+            <nav class="journey-nav" aria-label="Career and education milestones">
+              <ol class="journey-timeline" id="journeyTimeline"></ol>
+            </nav>
+            <article class="journey-feature" id="journeyFeature" aria-labelledby="journeyFeatureTitle">
+              <figure class="journey-feature-photo" id="journeyFeaturePhoto"></figure>
+              <div class="journey-feature-copy">
+                <div class="journey-feature-meta">
+                  <span class="mono" id="journeyFeatureYear"></span>
+                  <span id="journeyFeatureLocation"></span>
+                </div>
+                <h3 id="journeyFeatureTitle" aria-live="polite"></h3>
+                <p id="journeyFeatureSummary"></p>
+                <button class="journey-explore" id="journeyExplore" type="button">
+                  Explore Story <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -197,26 +254,26 @@
           <p class="kicker mono reveal">05 — Wins &amp; Roles</p>
           <h2 class="title reveal">Proof of <span class="grad">work</span></h2>
           <div class="bento">
-            <div class="b b-big reveal tilt"><span class="b-ico">🏆</span><h3>Grand Finalist</h3><p>Barclays Hack-O-Hire'26 · 24-hour hackathon</p></div>
-            <div class="b reveal tilt"><span class="b-ico">🥇</span><h3>Winner</h3><p>PISB TechRush'25 · IEEE PICT</p></div>
-            <div class="b reveal tilt"><span class="b-ico">🥈</span><h3>Runner-up</h3><p>Reverse Coding · IEEE</p></div>
-            <div class="b reveal tilt"><span class="b-ico">⌨️</span><h3>Competitive Programming</h3><p>LeetCode · Codeforces · CodeChef</p></div>
-            <div class="b reveal tilt"><span class="b-ico">🎖️</span><h3>NCC Cadet Commander</h3><p>Led drills and teams</p></div>
-            <div class="b b-wide reveal tilt"><span class="b-ico">🧭</span><h3>Coordinator &amp; CR</h3><p>ML Domain Coordinator (Concepts'25) · Agri Coordinator &amp; Social Media Head (TechFiesta'26) · Class Representative</p></div>
+            <div class="b b-big reveal"><span class="b-ico">🏆</span><h3>Grand Finalist</h3><p>Barclays Hack-O-Hire'26 · 24-hour hackathon</p></div>
+            <div class="b reveal"><span class="b-ico">🥇</span><h3>Winner</h3><p>PISB TechRush'25 · IEEE PICT</p></div>
+            <div class="b reveal"><span class="b-ico">🥈</span><h3>Runner-up</h3><p>Reverse Coding · IEEE</p></div>
+            <div class="b reveal"><span class="b-ico">⌨️</span><h3>Competitive Programming</h3><p>LeetCode · Codeforces · CodeChef</p></div>
+            <div class="b reveal"><span class="b-ico">🎖️</span><h3>NCC Cadet Commander</h3><p>Led drills and teams</p></div>
+            <div class="b b-wide reveal"><span class="b-ico">🧭</span><h3>Coordinator &amp; CR</h3><p>ML Domain Coordinator (Concepts'25) · Agri Coordinator &amp; Social Media Head (TechFiesta'26) · Class Representative</p></div>
           </div>
         </div>
       </section>
 
       <!-- ============ 6 · CONTACT ============ -->
-      <section class="panel contact" id="contact" data-theme="dark">
+      <section class="panel contact" id="contact">
         <div class="contact-glow"></div>
         <div class="panel-in">
           <p class="kicker mono reveal">06 — Get in touch</p>
           <h2 class="mega reveal">Let's build<br /><span class="grad">something real.</span></h2>
           <div class="contact-row reveal">
-            <a class="c-link magnetic" href="mailto:sanketvalunj6@gmail.com"><small class="mono">Email</small>sanketvalunj6@gmail.com</a>
-            <a class="c-link magnetic" href="https://www.linkedin.com/in/sanketvalunj/" target="_blank" rel="noopener"><small class="mono">LinkedIn</small>/in/sanketvalunj</a>
-            <a class="c-link magnetic" href="https://github.com/sanketvalunj" target="_blank" rel="noopener"><small class="mono">GitHub</small>/sanketvalunj</a>
+            <a class="c-link" href="mailto:sanketvalunj6@gmail.com"><small class="mono">Email</small>sanketvalunj6@gmail.com</a>
+            <a class="c-link" href="https://www.linkedin.com/in/sanketvalunj/" target="_blank" rel="noopener"><small class="mono">LinkedIn</small>/in/sanketvalunj</a>
+            <a class="c-link" href="https://github.com/sanketvalunj" target="_blank" rel="noopener"><small class="mono">GitHub</small>/sanketvalunj</a>
           </div>
           <p class="foot mono">© <span id="year"></span> Sanket Valunj · Designed &amp; built in Pune</p>
         </div>
@@ -225,9 +282,66 @@
     </div>
   </main>
 
+  <dialog class="journey-dialog" id="journeyDialog" aria-labelledby="storyTitle" aria-describedby="storySummary">
+    <div class="journey-dialog-scroll" id="journeyDialogScroll" data-lenis-prevent>
+      <header class="journey-dialog-header">
+        <button class="journey-back" id="journeyBack" type="button"><span aria-hidden="true">←</span> Back to Journey</button>
+        <button class="journey-close" id="journeyClose" type="button" aria-label="Close event story">Close <span aria-hidden="true">×</span></button>
+      </header>
+      <article class="journey-story">
+        <header class="journey-story-heading">
+          <p class="journey-story-year mono" id="storyYear"></p>
+          <h2 id="storyTitle"></h2>
+          <div class="journey-story-meta">
+            <p><span>Date</span><strong id="storyDate"></strong></p>
+            <p><span>Location</span><strong id="storyLocation"></strong></p>
+          </div>
+          <p class="journey-story-summary" id="storySummary"></p>
+        </header>
+        <figure class="journey-story-cover" id="storyCover"></figure>
+        <div class="journey-story-sections" id="storySections"></div>
+        <section class="journey-gallery" id="storyGallery" aria-labelledby="storyGalleryTitle" hidden>
+          <div class="journey-detail-heading">
+            <p class="journey-story-year mono">Photo journal</p>
+            <h3 id="storyGalleryTitle">Scenes from the day</h3>
+          </div>
+          <div class="journey-gallery-grid" id="storyGalleryGrid"></div>
+        </section>
+        <nav class="journey-resources" id="storyResources" aria-label="Event links" hidden>
+          <h3>Related material</h3>
+          <ul id="storyResourceList"></ul>
+        </nav>
+        <nav class="journey-story-pagination" aria-label="Browse journey events">
+          <button id="storyPrevious" type="button"><span aria-hidden="true">←</span><span id="storyPreviousLabel"></span></button>
+          <span class="mono" id="storyPosition" aria-live="polite"></span>
+          <button id="storyNext" type="button"><span id="storyNextLabel"></span><span aria-hidden="true">→</span></button>
+        </nav>
+        <button class="journey-back journey-back-bottom" id="journeyReturnBottom" type="button"><span aria-hidden="true">←</span> Back to Journey</button>
+      </article>
+    </div>
+
+    <dialog class="journey-lightbox" id="journeyLightbox" aria-label="Event photo viewer">
+      <div class="journey-lightbox-inner">
+        <header class="journey-lightbox-header">
+          <span class="mono" id="lightboxCount" aria-live="polite"></span>
+          <button class="journey-close" id="lightboxClose" type="button" aria-label="Close photo viewer">Close <span aria-hidden="true">×</span></button>
+        </header>
+        <div class="journey-lightbox-stage">
+          <button class="lightbox-step" id="lightboxPrevious" type="button" aria-label="Previous photograph">←</button>
+          <figure>
+            <img id="lightboxImage" alt="" />
+            <figcaption id="lightboxCaption"></figcaption>
+          </figure>
+          <button class="lightbox-step" id="lightboxNext" type="button" aria-label="Next photograph">→</button>
+        </div>
+      </div>
+    </dialog>
+  </dialog>
+
   <script src="js/vendor/gsap.min.js"></script>
   <script src="js/vendor/ScrollTrigger.min.js"></script>
   <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/journey-data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
